@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "lastVerified": "2026-12-09",
+    "lastVerifiedHuman": "December 9, 2026",
+    "sourceUrl": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+    "sourceLastReviewed": "July 28, 2026"
+  },
+  "nextYear": 2027,
+  "year2027": {
+    "status": "unpublished",
+    "asOfHuman": "December 9, 2026",
+    "expectedWindow": "mid-December 2026",
+    "announcementId": null,
+    "sourceUrl": null
+  },
+  "current": {
+    "year": 2026,
+    "periodLabel": "July 1 – December 31, 2026",
+    "business": 76,
+    "charity": 14,
+    "medical": 23.5,
+    "moving": 23.5,
+    "announcementId": "IR-2026-29"
+  },
+  "prior": {
+    "year": 2026,
+    "periodLabel": "January 1 – June 30, 2026",
+    "business": 72.5,
+    "charity": 14,
+    "medical": 20.5,
+    "moving": 20.5,
+    "announcementId": "IR-2025-128"
+  },
+  "history": [
+    { "period": "2026 (July 1 – Dec 31)", "business": 76, "charity": 14, "medicalMoving": 23.5, "source": "IR-2026-29" },
+    { "period": "2026 (Jan 1 – June 30)", "business": 72.5, "charity": 14, "medicalMoving": 20.5, "source": "IR-2025-128" },
+    { "period": "2025", "business": 70, "charity": 14, "medicalMoving": 21, "source": "IR-2024-312" },
+    { "period": "2024", "business": 67, "charity": 14, "medicalMoving": 21, "source": "IR-2023-239" },
+    { "period": "2023", "business": 65.5, "charity": 14, "medicalMoving": 22, "source": "IR-2022-234" },
+    { "period": "July 1 – Dec 31, 2022", "business": 62.5, "charity": 14, "medicalMoving": 22, "source": "IR-2022-124" },
+    { "period": "Jan 1 – June 30, 2022", "business": 58.5, "charity": 14, "medicalMoving": 18, "source": "IR-2021-251" },
+    { "period": "2021", "business": 56, "charity": 14, "medicalMoving": 16, "source": "IR-2020-279" },
+    { "period": "2020", "business": 57.5, "charity": 14, "medicalMoving": 17, "source": "IR-2019-215" },
+    { "period": "2019", "business": 58, "charity": 14, "medicalMoving": 20, "source": "IR-2018-251" },
+    { "period": "2018", "business": 54.5, "charity": 14, "medicalMoving": 18, "source": "IR-2017-204" },
+    { "period": "2017", "business": 53.5, "charity": 14, "medicalMoving": 17, "source": "IR-2016-169" },
+    { "period": "2016", "business": 54, "charity": 14, "medicalMoving": 19, "source": "IR-2015-137" },
+    { "period": "2015", "business": 57.5, "charity": 14, "medicalMoving": 23, "source": "IR-2014-114" },
+    { "period": "2014", "business": 56, "charity": 14, "medicalMoving": 23.5, "source": "IR-2013-95" },
+    { "period": "2013", "business": 56.5, "charity": 14, "medicalMoving": 24, "source": "IR-2012-95" },
+    { "period": "2012", "business": 55.5, "charity": 14, "medicalMoving": 23, "source": "IRB-2012-02" },
+    { "period": "July 1 – Dec 31, 2011", "business": 55.5, "charity": 14, "medicalMoving": 23.5, "source": "IR-2011-69" },
+    { "period": "Jan 1 – June 30, 2011", "business": 51, "charity": 14, "medicalMoving": 19, "source": "IR-2010-119" }
+  ],
+  "taxBrackets": [10, 12, 22, 24, 32, 35, 37]
+}

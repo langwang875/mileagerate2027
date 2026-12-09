@@ -24,6 +24,11 @@ Every headline, status banner, table, calculator default, FAQ answer, JSON-LD bl
 sitemap `lastmod` reads from that file, so nothing else needs touching. If the year splits
 mid-year again (as 2026 did), the same pattern as `prior` + `current` handles it.
 
+## Evidence
+
+`docs/evidence/` holds the screenshots of the live site and the Lighthouse table measured
+against the deployed URL (mobile emulation, 4x CPU, slow 4G), plus the command to reproduce it.
+
 ## Local development
 
 ```bash

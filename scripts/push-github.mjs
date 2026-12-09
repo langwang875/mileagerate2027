@@ -24,14 +24,14 @@ const SKIP_DIRS = new Set([
   "node_modules", ".next", "out", ".home", "screenshots", "lighthouse",
   ".chrome", ".pnpm-store", ".tmp", ".git", ".browsers",
 ]);
-const SKIP_FILES = new Set(["build.log", "verify.log", "downloaded-log.csv", ".DS_Store"]);
+const SKIP_FILES = new Set(["build.log", "verify.log", "verify-live.log", "downloaded-log.csv", ".DS_Store"]);
 
 function walk(dir, acc = []) {
   for (const entry of readdirSync(dir)) {
     const full = join(dir, entry);
     const rel = relative(root, full);
     if (SKIP_DIRS.has(entry) || SKIP_FILES.has(entry)) continue;
-    if (rel.startsWith("screenshots/") || rel.startsWith("lighthouse/")) continue;
+    if (rel.startsWith("screenshots/") || rel.startsWith("lighthouse/") || rel.startsWith("lighthouse-live/")) continue;
     const s = statSync(full);
     if (s.isDirectory()) walk(full, acc);
     else acc.push(rel);

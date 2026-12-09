@@ -4,3 +4,11 @@ out/
 .env*.local
 .DS_Store
 *.log
+
+screenshots/
+lighthouse/
+lighthouse-live/
+*-live.log
+build.log
+verify.log
+.history/
